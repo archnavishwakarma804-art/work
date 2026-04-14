@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>questionc</title>
+</head>
+<body>
+   <input type="text" id="inp" placeholder="Press a key here!">
+      
+
+     <script>
+     document.getElementById("inp").addEventListener("keypress", function() {
+     document.getElementById("demo").innerHTML="You pressed:"+event.key;
+     });
+     </script> 
+</body>
+</html>

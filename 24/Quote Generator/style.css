@@ -1,0 +1,24 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(182, 145, 249);
+    color: azure;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    text-align: center;
+    background-color: rgb(231, 191, 211);
+    padding: 30px 40px;
+    box-shadow: 0 4px 12px rgb(68, 67, 67);
+    width: 700px;
+
+}
+h1{
+    margin-bottom: 20px;
+    color: rgb(249, 240, 240);
+
+}

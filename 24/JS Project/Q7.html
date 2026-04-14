@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>question7</title>
+</head>
+<body>
+<textarea id="textbox" rows="5" cols="30"></textarea> 
+<p id="result">words: 0 | Characters: 0</p>
+<button id="clearBtn">Clear Text </button>
+
+  <script>
+    let textbox = document.getElementById("textbox");
+    let result = document.getElementById("result");
+    let clearBtn = document.getElementById("clearBtn");
+    
+    function countWords() {
+    let text = document.getElementById("texts").value;
+    let words = text.trim().split(/\s+/).length;
+    let chars = text.length;
+
+    console.log("Words:", words);
+    console.log("Characters:", chars);
+}
+  </script>
+</body>
+</html>

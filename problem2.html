@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>problem2</title>
+</head>
+
+<body>
+    <script>
+        // var car1 = new car {
+
+        //     brand: "kia",
+        //    colour: "midnight",
+        //     model: "seltos",
+        //     year: "2024",
+        // };
+        
+        function car(brand, model,year,colour) {
+            this.brand=brand;
+            this.colour=colour;
+            this.model=model;
+            this.year=year;
+            this.dic=function(){
+
+                
+                return  this.brand+""+this.model;
+            }
+        }
+        // create an objtect of car
+         let car1=new car("kia","midnight","seltos","2024");
+         let car2=new car ("ihh","green","yamha","1956");
+            //   object
+        console.log(car1);
+        console.log(car2);
+
+
+        console.log(car1.brand);
+        //   method call
+        console.log(car1.dic());
+
+        
+        
+
+    </script>
+
+</body>
+
+</html>

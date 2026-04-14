@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DOM Practice</title>
+  
+</head>
+<body>
+
+1(a)
+<button id="btn">Click Me</button>
+
+ 1(b)
+<p id="hoverText">Hover over me</p>
+
+<!-- 1(c) -->
+<input id="keyInput" placeholder="Press key">
+<p id="keyOutput"></p>
+
+<!-- 1(d) -->
+<p id="loadText">Loading...</p>
+
+<!-- 1(g) -->
+<p id="counter">0</p>
+
+<!-- 1(h) -->
+<form id="myForm">
+  <input type="text" required>
+  <button type="submit">Submit</button>
+</form>
+
+<!-- 2 -->
+<p id="changeText">Old Text</p>
+
+<!-- 3 -->
+<img id="img" src="https://via.placeholder.com/100">
+
+<!-- 4 -->
+<div id="box" style="width:100px;height:100px;background:red;"></div>
+
+<!-- 5 -->
+<input id="inputBox">
+
+<!-- 6 Temperature Converter -->
+<h3>Temperature Converter</h3>
+<input id="celsius" placeholder="Celsius">
+<input id="fahrenheit" placeholder="Fahrenheit">
+
+<!-- 7 Word Counter -->
+<h3>Word Counter</h3>
+<textarea id="textArea"></textarea>
+<p id="wordCount"></p>
+
+<!-- 8 Digital Clock -->
+<h3 id="clock"></h3>
+
+<!-- 9 -->
+<p id="para">Change my class</p>
+
+<!-- 10 -->
+<button id="toggleBtn">Toggle Box</button>
+
+<!-- 11 -->
+<p id="colorText">Change my color</p>
+
+<!-- 12 -->
+<p class="item">Item1</p>
+<p class="item">Item2</p>
+
+<!-- 13 -->
+<input name="username" value="Archna">
+
+<script>
+
+// 1(a)
+document.getElementById("btn").onclick = () => alert("Button Clicked");
+
+// 1(b)
+document.getElementById("hoverText").onmouseover = function() {
+  this.style.color = "blue";
+};
+
+// 1(c)
+document.getElementById("keyInput").addEventListener("keypress", (e) => {
+  document.getElementById("keyOutput").innerText = e.key;
+});
+
+// 1(d)
+setTimeout(() => {
+  document.getElementById("loadText").innerText = "Loaded!";
+}, 3000);
+
+// 1(e)
+window.onload = () => alert("Page Fully Loaded");
+
+// 1(f)
+window.addEventListener("scroll", () => console.log("Scrolling..."));
+
+// 1(g)
+let count = 0;
+setInterval(() => {
+  count++;
+  document.getElementById("counter").innerText = count;
+}, 2000);
+
+// 1(h)
+document.getElementById("myForm").addEventListener("submit", (e) => {
+  e.preventDefault();
+  alert("Form Submitted");
+});
+
+// 2
+document.getElementById("changeText").innerText = "New Text";
+
+// 3
+document.getElementById("img").src = "https://via.placeholder.com/150";
+
+// 4
+document.getElementById("box").style.backgroundColor = "green";
+
+// 5
+document.getElementById("inputBox").value = "Hello JS";
+
+// 6 Temperature Converter
+document.getElementById("celsius").addEventListener("input", function() {
+  document.getElementById("fahrenheit").value = (this.value * 9/5) + 32;
+});
+
+document.getElementById("fahrenheit").addEventListener("input", function() {
+  document.getElementById("celsius").value = (this.value - 32) * 5/9;
+});
+
+// 7 Word Counter
+document.getElementById("textArea").addEventListener("input", function() {
+  let words = this.value.trim().split(/\s+/).filter(w => w.length>0).length;
+  document.getElementById("wordCount").innerText = "Words: " + words;
+});
+
+// 8 Digital Clock
+setInterval(() => {
+  document.getElementById("clock").innerText = new Date().toLocaleTimeString();
+}, 1000);
+
+// 9
+document.getElementById("para").className = "newClass";
+
+// 10
+document.getElementById("toggleBtn").onclick = () => {
+  document.getElementById("box").classList.toggle("active");
+};
+
+// 11
+document.getElementById("colorText").style.color = "purple";
+
+// 12
+let items = document.getElementsByClassName("item");
+console.log(items);
+
+// 13
+let user = document.getElementsByName("username")[0];
+console.log(user.value);
+
+// 14 DOM Navigation
+// let parent = document.getElementById("para").parentNode;
+// let children = document.body.children;
+// let next = document.getElementById("para").nextElementSibling;
+
+// console.log(parent, children, next);
+
+</script>
+
+</body>
+</html> 
